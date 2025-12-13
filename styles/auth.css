@@ -1,0 +1,157 @@
+:root {
+    --primary-color: #e50914; /* Màu đỏ khẩn cấp/nhấn mạnh */
+    --accent-color: #ff5722; /* Màu cam cảnh báo */
+    --background-color: #141414;
+    --form-bg-color: #1c1c1c;
+    --text-color: #ffffff;
+    --input-border-color: #333;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: var(--background-color);
+    color: var(--text-color);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    /* Thêm hình nền trừu tượng liên quan đến năng lượng/thảm họa (Tùy chọn) */
+    background-image: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('https://images.unsplash.com/photo-1534796335345-d86b5e19277d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wzODc3ODR8MHwxfHNlYXJjaHwxfHxzbW9rZSUyMGZpcmUlMjBhYnN0cmFjdHxlbnwwfHx8fDE3MDkyNDYwMjZ8MA&ixlib=rb-4.0.3&q=80&w=1080');
+    background-size: cover;
+    background-position: center;
+}
+
+.form-wrapper {
+    background-color: var(--form-bg-color);
+    padding: 60px 68px;
+    border-radius: 10px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+    width: 100%;
+    max-width: 450px;
+    margin: 20px;
+}
+
+.form-wrapper h2 {
+    font-size: 2rem;
+    font-weight: 700;
+    margin-bottom: 28px;
+    color: var(--accent-color); /* Tiêu đề nổi bật */
+}
+
+.form-control {
+    position: relative;
+    margin-bottom: 25px;
+}
+
+.form-control input {
+    width: 100%;
+    background-color: #333;
+    border: none;
+    border-radius: 4px;
+    color: var(--text-color);
+    padding: 16px 20px 0;
+    height: 50px;
+    font-size: 1rem;
+    outline: none;
+    transition: background-color 0.2s;
+}
+
+/* Hiệu ứng label nổi */
+.form-control label {
+    position: absolute;
+    top: 50%;
+    left: 20px;
+    transform: translateY(-50%);
+    color: #8c8c8c;
+    font-size: 1rem;
+    pointer-events: none;
+    transition: all 0.2s ease;
+}
+
+.form-control input:focus + label,
+.form-control input:not(:placeholder-shown) + label,
+.form-control input:valid + label {
+    top: 8px;
+    font-size: 0.75rem;
+}
+
+/* Thay đổi màu nút thành màu cảnh báo */
+button[type="submit"] {
+    width: 100%;
+    padding: 16px;
+    background-color: var(--primary-color);
+    color: var(--text-color);
+    border: none;
+    border-radius: 4px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    cursor: pointer;
+    margin-top: 10px;
+    transition: background-color 0.2s, transform 0.1s;
+}
+
+button[type="submit"]:hover {
+    background-color: #d81f26; /* Màu đỏ đậm hơn khi hover */
+    transform: translateY(-1px);
+}
+
+.form-help {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 0.85rem;
+    margin-top: 15px;
+    color: #b3b3b3;
+}
+
+.form-help a {
+    color: #b3b3b3;
+    text-decoration: none;
+    transition: color 0.2s;
+}
+
+.form-help a:hover {
+    text-decoration: underline;
+    color: var(--text-color);
+}
+
+.remember-me input[type="checkbox"] {
+    margin-right: 5px;
+}
+
+/* Footer form text */
+.form-wrapper p {
+    font-size: 1rem;
+    color: #b3b3b3;
+    margin-top: 50px;
+}
+
+.form-wrapper p a {
+    color: var(--accent-color);
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.2s;
+}
+
+.form-wrapper p a:hover {
+    color: var(--text-color);
+    text-decoration: underline;
+}
+
+/* Responsive */
+@media (max-width: 740px) {
+    body {
+        background: var(--background-color); /* Bỏ hình nền lớn trên di động */
+        align-items: flex-start;
+    }
+    .form-wrapper {
+        padding: 30px 20px;
+        box-shadow: none;
+        max-width: none;
+        width: auto;
+        margin: 0;
+        border-radius: 0;
+        background-color: var(--background-color);
+    }
+}

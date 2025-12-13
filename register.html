@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Register | Disaster Alert System</title>
+    <link rel="stylesheet" href="./styles/auth.css" />
+  </head>
+  <body>
+    <div class="form-wrapper">
+      <h2>Sign Up for Disaster Alerts</h2> 
+      <form action="#">
+        <div class="form-control">
+          <input id="username" type="text" required />
+          <label>Full Name / Organization</label>
+        </div>
+        <div class="form-control">
+          <input id="email" type="text" required />
+          <label>Email (for Alerts)</label>
+        </div>
+        <div class="form-control">
+          <input id="password" type="password" required />
+          <label>Password</label>
+        </div>
+        
+        <div class="form-control">
+          <input id="location" type="text" required />
+          <label>Your City/Region (For localized alerts)</label>
+        </div>
+
+        <button type="submit">Register & Receive Alerts</button>
+        
+        <div class="form-help">
+          <div class="remember-me">
+            <input type="checkbox" id="remember-me" />
+            <label for="remember-me">Keep me signed in</label>
+          </div>
+          <a href="#">Need help?</a>
+        </div>
+      </form>
+      <p>Already registered? <a href="./login.html">Sign in to manage alerts</a></p>
+    </div>
+
+    <script src="./scripts/register.js"></script>
+  </body>
+</html>

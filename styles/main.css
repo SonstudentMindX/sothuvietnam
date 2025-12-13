@@ -1,0 +1,103 @@
+/* ====== RESET ====== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Poppins", sans-serif;
+    background-color: #0b0c10; /* Giữ màu nền tối */
+    color: #fff;
+    line-height: 1.6;
+}
+
+/* ====== NAVBAR ====== */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    background: rgba(0, 0, 0, 0.5);
+    backdrop-filter: blur(6px);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    transition: background 0.3s ease;
+}
+
+.logo {
+    font-size: 1.6rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.highlight {
+    /* Đổi màu nhấn chính sang màu Cam/Cảnh báo */
+    color: #ff512f; /* Màu Cam Rực */
+}
+
+.nav-actions {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+#search-input {
+    padding: 8px 12px;
+    border: none;
+    border-radius: 5px;
+    outline: none;
+    background-color: #1a1a1a;
+    color: #fff;
+}
+
+#search-btn {
+    /* Đổi màu nút tìm kiếm sang màu Cam/Cảnh báo */
+    background-color: #ff512f; 
+    border: none;
+    color: white;
+    padding: 8px 12px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+
+#search-btn:hover {
+    background-color: #ff7043; /* Màu cam nhạt hơn khi hover */
+}
+
+#avatar-container i {
+    font-size: 1.8rem;
+    cursor: pointer;
+    transition: transform 0.3s;
+}
+
+#avatar-container i:hover {
+    transform: scale(1.1);
+    color: #ff512f; /* Thêm màu nhấn khi hover */
+}
+
+/* ====== FOOTER ====== */
+footer {
+    background-color: #111;
+    text-align: center;
+    padding: 20px 0;
+    margin-top: 40px;
+}
+
+.footer-links {
+    margin-top: 10px;
+}
+
+.footer-links a {
+    color: #ccc;
+    margin: 0 8px;
+    font-size: 1.2rem;
+    transition: color 0.2s ease;
+}
+
+.footer-links a:hover {
+    /* Đổi màu nhấn ở footer */
+    color: #ff512f; 
+}

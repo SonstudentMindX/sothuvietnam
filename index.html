@@ -1,26 +1,102 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-     <link rel="stylesheet" href="index.css" />
-    <title>Danh sách động vật ở trong sở thú</title>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Disaster Hub | Natural Disaster Alerts</title>
+    <link rel="icon" href="./assets/icon.png" type="image/x-icon" /> 
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+    <link rel="stylesheet" href="./styles/main.css" />
+    <link rel="stylesheet" href="./styles/home.css" />
 </head>
 <body>
-    <section id="animal-list-container">
-    <h2>danh sách động vật trong sở thú</h2>
+    <header class="navbar">
+        <div class="logo">Disaster<span class="highlight">hub</span> </div>
+        <div class="nav-actions">
+            <input type="text" id="search-input" placeholder="Search events..." />
+            <button id="search-btn"><i class="fa-solid fa-magnifying-glass"></i></button>
+            <div id="avatar-container">
+                <a href="./login.html"><i class="fa-solid fa-user-circle"></i></a>
+            </div>
+        </div>
+    </header>
+
+    <section class="welcome-section">
+        <div class="welcome-content">
+            <h1 class="welcome-title">Welcome to Natural Disaster Hub</h1>
+            <p class="welcome-subtitle">
+                Discover trending, active, and top-rated disaster alerts and environmental data — all in one place.
+            </p>
+            <button class="explore-btn" onclick="document.querySelector('.disaster-list-section').scrollIntoView({ behavior: 'smooth' })">
+                Explore Alerts
+            </button>
+        </div>
     </section>
-   
-   
-   
-   
-   
-   
-   
-   
-   
-   
-   
-    <script src="home.js"></script>
+
+    <main class="disaster-list-section">
+        
+        <div class="movie-category">
+            <h2>Active Alerts (Now)</h2>
+            <div class="movie-slider-container">
+                <button class="scroll-btn left">
+                    <i class="fa-solid fa-chevron-left"></i>
+                </button>
+                <div id="now-playing" class="movie-slider"></div>
+                <button class="scroll-btn right">
+                    <i class="fa-solid fa-chevron-right"></i>
+                </button>
+            </div>
+        </div>
+
+        <div class="movie-category">
+            <h2>Trending Environmental Events</h2>
+            <div class="movie-slider-container">
+                <button class="scroll-btn left">
+                    <i class="fa-solid fa-chevron-left"></i>
+                </button>
+                <div id="popular" class="movie-slider"></div>
+                <button class="scroll-btn right">
+                    <i class="fa-solid fa-chevron-right"></i>
+                </button>
+            </div>
+        </div>
+
+        <div class="movie-category">
+            <h2>Top Severity Ratings</h2>
+            <div class="movie-slider-container">
+                <button class="scroll-btn left">
+                    <i class="fa-solid fa-chevron-left"></i>
+                </button>
+                <div id="top-rated" class="movie-slider"></div>
+                <button class="scroll-btn right">
+                    <i class="fa-solid fa-chevron-right"></i>
+                </button>
+            </div>
+        </div>
+
+        <div class="movie-category">
+            <h2>Future Forecasts & Risks</h2>
+            <div class="movie-slider-container">
+                <button class="scroll-btn left">
+                    <i class="fa-solid fa-chevron-left"></i>
+                </button>
+                <div id="upcoming" class="movie-slider"></div>
+                <button class="scroll-btn right">
+                    <i class="fa-solid fa-chevron-right"></i>
+                </button>
+            </div>
+        </div>
+
+    <footer>
+        <p>&copy; 2025 MindX Science</p>
+        <div class="footer-links">
+            <a href="#"><i class="fa-brands fa-github"></i></a>
+            <a href="#"><i class="fa-brands fa-facebook"></i></a>
+            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+        </div>
+    </footer>
+
+    <script src="./scripts/config.js"></script>
+    <script type="module" src="./scripts/home.js"></script>
 </body>
 </html>
